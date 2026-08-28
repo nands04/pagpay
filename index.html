@@ -1317,6 +1317,21 @@ footer{background:#080808;border-top:1px solid rgba(255,255,255,.03);padding:72p
       <span class="plan-name">D1 · MegaPay</span>
       <span class="plan-sub">Recebe amanhã · Venda hoje, recebe amanhã</span>
     </button>
+    <button class="plan-btn" onclick="showPlan('d0-premium',this)" role="tab" aria-selected="false" aria-controls="plan-d0-premium">
+      <span class="plan-badge-empty"></span>
+      <span class="plan-name">D0 - PREMIUM</span>
+      <span class="plan-sub">Recebe na hora · Venda agora, receba na hora!</span>
+    </button>
+    <button class="plan-btn" onclick="showPlan('d0-nahora',this)" role="tab" aria-selected="false" aria-controls="plan-d0-nahora">
+      <span class="plan-badge-empty"></span>
+      <span class="plan-name">D+0 (Na Hora)</span>
+      <span class="plan-sub">Recebe na hora · Tabela D+0</span>
+    </button>
+    <button class="plan-btn" onclick="showPlan('d1-premium',this)" role="tab" aria-selected="false" aria-controls="plan-d1-premium">
+      <span class="plan-badge-empty"></span>
+      <span class="plan-name">D1 - PREMIUM</span>
+      <span class="plan-sub">Recebe amanhã · Venda hoje, receba amanhã!</span>
+    </button>
   </div>
 
   <!-- ── D+1 ELITE ── -->
@@ -1501,6 +1516,119 @@ footer{background:#080808;border-top:1px solid rgba(255,255,255,.03);padding:72p
           <tr><td>Parcelado 16x</td><td>14,52%</td><td>14,82%</td><td>14,82%</td></tr>
           <tr><td>Parcelado 17x</td><td>15,18%</td><td>15,48%</td><td>15,48%</td></tr>
           <tr><td>Parcelado 18x</td><td>15,83%</td><td>16,13%</td><td>16,13%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── D0 - PREMIUM ── -->
+  <div id="plan-d0-premium" class="rates-table-wrap fade-in" role="tabpanel">
+    <div class="rates-highlights">
+      <div class="rates-hl"><span class="hl-val">1,15%</span><span class="hl-lbl">Débito Visa/MC</span></div>
+      <div class="rates-hl"><span class="hl-val">3,29%</span><span class="hl-lbl">Crédito à vista</span></div>
+      <div class="rates-hl"><span class="hl-val">0,55%</span><span class="hl-lbl">PIX</span></div>
+      <div class="rates-hl"><span class="hl-val">15,60%</span><span class="hl-lbl">Parcelado 18x</span></div>
+      <div class="rates-hl"><span class="hl-val">D+0</span><span class="hl-lbl">Mesmo dia</span></div>
+    </div>
+    <div class="rates-scroll">
+      <table class="rates-tbl" aria-label="Taxas D0 - PREMIUM">
+        <thead><tr><th>Modalidade</th><th>Visa / Master</th><th>Elo</th><th>Demais Bandeiras</th></tr></thead>
+        <tbody>
+          <tr class="row-pix"><td>&#9679; PIX</td><td colspan="3">0,55%</td></tr>
+          <tr><td>Débito</td><td>1,15%</td><td>1,35%</td><td>2,05%</td></tr>
+          <tr><td>Crédito à vista</td><td>3,29%</td><td>3,35%</td><td>4,15%</td></tr>
+          <tr><td>Parcelado 2x</td><td>4,17%</td><td>4,27%</td><td>4,65%</td></tr>
+          <tr><td>Parcelado 3x</td><td>4,93%</td><td>5,03%</td><td>5,41%</td></tr>
+          <tr><td>Parcelado 4x</td><td>5,68%</td><td>5,78%</td><td>6,16%</td></tr>
+          <tr><td>Parcelado 5x</td><td>6,42%</td><td>6,52%</td><td>6,90%</td></tr>
+          <tr><td>Parcelado 6x</td><td>7,15%</td><td>7,25%</td><td>7,63%</td></tr>
+          <tr><td>Parcelado 7x</td><td>7,09%</td><td>7,48%</td><td>7,58%</td></tr>
+          <tr><td>Parcelado 8x</td><td>7,81%</td><td>8,20%</td><td>8,30%</td></tr>
+          <tr><td>Parcelado 9x</td><td>8,53%</td><td>8,92%</td><td>9,02%</td></tr>
+          <tr><td>Parcelado 10x</td><td>9,22%</td><td>9,61%</td><td>9,71%</td></tr>
+          <tr><td>Parcelado 11x</td><td>9,93%</td><td>10,32%</td><td>10,42%</td></tr>
+          <tr><td>Parcelado 12x</td><td>10,61%</td><td>11,00%</td><td>11,10%</td></tr>
+          <tr><td>Parcelado 13x</td><td>12,29%</td><td>12,39%</td><td>12,39%</td></tr>
+          <tr><td>Parcelado 14x</td><td>12,96%</td><td>13,06%</td><td>13,06%</td></tr>
+          <tr><td>Parcelado 15x</td><td>13,63%</td><td>13,73%</td><td>13,73%</td></tr>
+          <tr><td>Parcelado 16x</td><td>14,30%</td><td>14,40%</td><td>14,40%</td></tr>
+          <tr><td>Parcelado 17x</td><td>14,95%</td><td>15,05%</td><td>15,05%</td></tr>
+          <tr><td>Parcelado 18x</td><td>15,60%</td><td>15,70%</td><td>15,70%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── D+0 (NA HORA) ── -->
+  <div id="plan-d0-nahora" class="rates-table-wrap fade-in" role="tabpanel">
+    <div class="rates-highlights">
+      <div class="rates-hl"><span class="hl-val">1,05%</span><span class="hl-lbl">Débito Visa/MC</span></div>
+      <div class="rates-hl"><span class="hl-val">3,05%</span><span class="hl-lbl">Crédito à vista</span></div>
+      <div class="rates-hl"><span class="hl-val">11,04%</span><span class="hl-lbl">Parcelado 12x</span></div>
+      <div class="rates-hl"><span class="hl-val">14,78%</span><span class="hl-lbl">Parcelado 18x</span></div>
+      <div class="rates-hl"><span class="hl-val">D+0</span><span class="hl-lbl">Mesmo dia</span></div>
+    </div>
+    <div class="rates-scroll">
+      <table class="rates-tbl" aria-label="Taxas D+0 (Na Hora)">
+        <thead><tr><th>Modalidade</th><th>Visa / Master</th><th>Elo</th><th>Demais Bandeiras</th></tr></thead>
+        <tbody>
+          <tr><td>Débito</td><td>1,05%</td><td>1,21%</td><td>1,95%</td></tr>
+          <tr><td>Crédito à vista</td><td>3,05%</td><td>3,41%</td><td>3,85%</td></tr>
+          <tr><td>Parcelado 2x</td><td>4,31%</td><td>4,31%</td><td>4,31%</td></tr>
+          <tr><td>Parcelado 3x</td><td>5,01%</td><td>5,01%</td><td>5,01%</td></tr>
+          <tr><td>Parcelado 4x</td><td>5,71%</td><td>5,71%</td><td>5,71%</td></tr>
+          <tr><td>Parcelado 5x</td><td>6,39%</td><td>6,39%</td><td>6,39%</td></tr>
+          <tr><td>Parcelado 6x</td><td>7,08%</td><td>7,08%</td><td>7,08%</td></tr>
+          <tr><td>Parcelado 7x</td><td>7,75%</td><td>8,05%</td><td>8,05%</td></tr>
+          <tr><td>Parcelado 8x</td><td>8,42%</td><td>8,72%</td><td>8,72%</td></tr>
+          <tr><td>Parcelado 9x</td><td>9,08%</td><td>9,38%</td><td>9,38%</td></tr>
+          <tr><td>Parcelado 10x</td><td>9,74%</td><td>10,04%</td><td>10,04%</td></tr>
+          <tr><td>Parcelado 11x</td><td>10,39%</td><td>10,69%</td><td>10,69%</td></tr>
+          <tr><td>Parcelado 12x</td><td>11,04%</td><td>11,34%</td><td>11,34%</td></tr>
+          <tr><td>Parcelado 13x</td><td>11,68%</td><td>11,98%</td><td>11,98%</td></tr>
+          <tr><td>Parcelado 14x</td><td>12,30%</td><td>12,60%</td><td>12,60%</td></tr>
+          <tr><td>Parcelado 15x</td><td>12,93%</td><td>13,23%</td><td>13,23%</td></tr>
+          <tr><td>Parcelado 16x</td><td>13,55%</td><td>13,85%</td><td>13,85%</td></tr>
+          <tr><td>Parcelado 17x</td><td>14,17%</td><td>14,47%</td><td>14,47%</td></tr>
+          <tr><td>Parcelado 18x</td><td>14,78%</td><td>15,08%</td><td>15,08%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── D1 - PREMIUM ── -->
+  <div id="plan-d1-premium" class="rates-table-wrap fade-in" role="tabpanel">
+    <div class="rates-highlights">
+      <div class="rates-hl"><span class="hl-val">1,10%</span><span class="hl-lbl">Débito Visa/MC</span></div>
+      <div class="rates-hl"><span class="hl-val">3,24%</span><span class="hl-lbl">Crédito à vista</span></div>
+      <div class="rates-hl"><span class="hl-val">0,50%</span><span class="hl-lbl">PIX</span></div>
+      <div class="rates-hl"><span class="hl-val">15,40%</span><span class="hl-lbl">Parcelado 18x</span></div>
+      <div class="rates-hl"><span class="hl-val">D+1</span><span class="hl-lbl">Recebimento</span></div>
+    </div>
+    <div class="rates-scroll">
+      <table class="rates-tbl" aria-label="Taxas D1 - PREMIUM">
+        <thead><tr><th>Modalidade</th><th>Visa / Master</th><th>Elo</th><th>Demais Bandeiras</th></tr></thead>
+        <tbody>
+          <tr class="row-pix"><td>&#9679; PIX</td><td colspan="3">0,50%</td></tr>
+          <tr><td>Débito</td><td>1,10%</td><td>1,30%</td><td>1,99%</td></tr>
+          <tr><td>Crédito à vista</td><td>3,24%</td><td>3,28%</td><td>4,10%</td></tr>
+          <tr><td>Parcelado 2x</td><td>4,10%</td><td>4,20%</td><td>4,58%</td></tr>
+          <tr><td>Parcelado 3x</td><td>4,84%</td><td>4,94%</td><td>5,32%</td></tr>
+          <tr><td>Parcelado 4x</td><td>5,58%</td><td>5,68%</td><td>6,06%</td></tr>
+          <tr><td>Parcelado 5x</td><td>6,32%</td><td>6,42%</td><td>6,80%</td></tr>
+          <tr><td>Parcelado 6x</td><td>7,04%</td><td>7,14%</td><td>7,52%</td></tr>
+          <tr><td>Parcelado 7x</td><td>6,97%</td><td>7,36%</td><td>7,46%</td></tr>
+          <tr><td>Parcelado 8x</td><td>7,68%</td><td>8,07%</td><td>8,17%</td></tr>
+          <tr><td>Parcelado 9x</td><td>8,38%</td><td>8,77%</td><td>8,87%</td></tr>
+          <tr><td>Parcelado 10x</td><td>9,08%</td><td>9,47%</td><td>9,57%</td></tr>
+          <tr><td>Parcelado 11x</td><td>9,77%</td><td>10,16%</td><td>10,26%</td></tr>
+          <tr><td>Parcelado 12x</td><td>10,45%</td><td>10,84%</td><td>10,94%</td></tr>
+          <tr><td>Parcelado 13x</td><td>12,12%</td><td>12,22%</td><td>12,22%</td></tr>
+          <tr><td>Parcelado 14x</td><td>12,79%</td><td>12,89%</td><td>12,89%</td></tr>
+          <tr><td>Parcelado 15x</td><td>13,45%</td><td>13,55%</td><td>13,55%</td></tr>
+          <tr><td>Parcelado 16x</td><td>14,10%</td><td>14,20%</td><td>14,20%</td></tr>
+          <tr><td>Parcelado 17x</td><td>14,76%</td><td>14,86%</td><td>14,86%</td></tr>
+          <tr><td>Parcelado 18x</td><td>15,40%</td><td>15,50%</td><td>15,50%</td></tr>
         </tbody>
       </table>
     </div>
